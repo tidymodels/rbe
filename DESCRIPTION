@@ -1,6 +1,6 @@
 Package: rbe
 Title: Rule-Based Ensembles
-Version: 0.0.1
+Version: 0.1.0
 Authors@R: c(
     person("Max", "Kuhn", , "max@posit.co", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0003-2402-136X")),
@@ -8,16 +8,17 @@ Authors@R: c(
            comment = c(ROR = "03wc8by49"))
   )
 Description: Fit RuleFit models for regression and classification, as
-    described by Friedman and Popescu (2008) <doi:10.1214/07-AOAS148>. A boosted
-    tree ensemble creates a set of rules, and a regularized generalized
-    linear model from 'glmnet' is fit to the original predictors and binary
-    indicators for the rules. The rules can be made with 'xgboost' (Chen
-    and Guestrin (2016) <doi:10.1145/2939672.2939785>), 'lightgbm' (Ke et
-    al. (2017)
+    described by Friedman and Popescu (2008) <doi:10.1214/07-AOAS148>. A
+    boosted tree ensemble creates a set of rules, and a regularized
+    generalized linear model from 'glmnet' is fit to the original
+    predictors and binary indicators for the rules. The rules can be made
+    with 'xgboost' (Chen and Guestrin (2016)
+    <doi:10.1145/2939672.2939785>), 'lightgbm' (Ke et al. (2017)
     <https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html>),
-    or 'catboost' (Prokhorenkova et al. (2018) <doi:10.48550/arXiv.1706.09516>).
+    or 'catboost' (Prokhorenkova et al. (2018)
+    <doi:10.48550/arXiv.1706.09516>).
 License: MIT + file LICENSE
-URL: https://github.com/tidymodels/rbe
+URL: https://github.com/tidymodels/rbe, https://tidymodels.github.io/rbe/
 BugReports: https://github.com/tidymodels/rbe/issues
 Depends:
     R (>= 4.3.0)
@@ -30,23 +31,22 @@ Imports:
     glmnet,
     hardhat,
     lorax (>= 0.3.0),
-    parsnip (>= 1.6.1.9000),
+    parsnip (>= 1.7.0),
     purrr,
     rlang,
     vctrs,
     withr
 Suggests: 
     ggrepel,
-    modeldata,
     lightgbm,
+    modeldata,
     recipes,
     spelling,
-    xgboost,
-    testthat (>= 3.0.0)
-Remotes:
-    tidymodels/parsnip
-Config/roxygen2/version: 8.1.1
+    testthat (>= 3.0.0),
+    xgboost
 Config/Needs/website: tidyverse/tidytemplate, rmarkdown
+Config/roxygen2/version: 8.1.1
+Config/testthat/edition: 3
 Encoding: UTF-8
 Language: en-US
 Roxygen: list(markdown = TRUE)
@@ -64,4 +64,3 @@ Collate:
     'rule_ensemble.R'
     'rules.R'
     'xgboost.R'
-Config/testthat/edition: 3
