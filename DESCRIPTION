@@ -44,8 +44,6 @@ Suggests:
     spelling,
     xgboost,
     testthat (>= 3.0.0)
-Remotes:
-    tidymodels/parsnip
 Config/roxygen2/version: 8.1.1
 Config/Needs/website: tidyverse/tidytemplate, rmarkdown
 Encoding: UTF-8
