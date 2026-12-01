@@ -17,7 +17,7 @@ Description: Fit RuleFit models for regression and classification, as
     <https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html>),
     or 'catboost' (Prokhorenkova et al. (2018) <doi:10.48550/arXiv.1706.09516>).
 License: MIT + file LICENSE
-URL: https://github.com/tidymodels/rbe
+URL: https://github.com/tidymodels/rbe, https://rbe.tidymodels.org/
 BugReports: https://github.com/tidymodels/rbe/issues
 Depends:
     R (>= 4.3.0)
