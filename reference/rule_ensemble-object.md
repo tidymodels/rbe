@@ -1,10 +1,10 @@
 # RuleFit Model Objects
 
-[`rule_ensemble()`](https://tidymodels.github.io/rbe/reference/rule_ensemble.md),
-[`rule_ensemble_xgb()`](https://tidymodels.github.io/rbe/reference/rule_ensemble_xgb.md),
-[`rule_ensemble_lgb()`](https://tidymodels.github.io/rbe/reference/rule_ensemble_lgb.md),
+[`rule_ensemble()`](https://rbe.tidymodels.org/reference/rule_ensemble.md),
+[`rule_ensemble_xgb()`](https://rbe.tidymodels.org/reference/rule_ensemble_xgb.md),
+[`rule_ensemble_lgb()`](https://rbe.tidymodels.org/reference/rule_ensemble_lgb.md),
 and
-[`rule_ensemble_ctb()`](https://tidymodels.github.io/rbe/reference/rule_ensemble_ctb.md)
+[`rule_ensemble_ctb()`](https://rbe.tidymodels.org/reference/rule_ensemble_ctb.md)
 return a list with class `"rule_ensemble"`. This page describes its
 elements.
 
@@ -30,7 +30,7 @@ are defined for the `"rule_ensemble"` class.
 
   - `rules`: A list column of R expressions that define the rule (e.g.,
     `wt <= 2.26 & qsec <= 19.17`). Use
-    [`show_rule()`](https://tidymodels.github.io/rbe/reference/show_rule.md)
+    [`show_rule()`](https://rbe.tidymodels.org/reference/show_rule.md)
     to print one.
 
   - `id`: The integer identifier of the tree node that defines the rule.

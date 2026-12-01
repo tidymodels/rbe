@@ -2,7 +2,7 @@ pandoc: 3.8.3
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles: {}
-last_built: 2026-11-28T22:02Z
+last_built: 2026-12-01T02:00Z
 urls:
-  reference: https://tidymodels.github.io/rbe/reference
-  article: https://tidymodels.github.io/rbe/articles
+  reference: https://rbe.tidymodels.org/reference
+  article: https://rbe.tidymodels.org/articles
