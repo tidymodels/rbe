@@ -1,3 +1,3 @@
-# rbe 0.0.1
+# rbe 0.1.0
 
 * Initial CRAN submission.
