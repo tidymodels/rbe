@@ -222,8 +222,8 @@ models by its name:
   [`rule_ensemble_ctb()`](https://rbe.tidymodels.org/dev/reference/rule_ensemble_ctb.md).
 
 - Arguments of
-  [`glmnet::glmnet()`](https://rdrr.io/pkg/glmnet/man/glmnet.html) go to
-  the glmnet model (e.g., `standardize` or `penalty.factor`).
+  [`glmnet::glmnet()`](https://glmnet.stanford.edu/reference/glmnet.html)
+  go to the glmnet model (e.g., `standardize` or `penalty.factor`).
   `path_values`, a numeric vector of penalty values for the glmnet path,
   also goes to the glmnet model; see
   [parsnip::glmnet-details](https://parsnip.tidymodels.org/reference/glmnet-details.html)
