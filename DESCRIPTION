@@ -25,6 +25,7 @@ Depends:
 Imports: 
     bonsai (>= 0.5.0),
     cli,
+    dials,
     dplyr,
     generics,
     ggplot2,
@@ -44,7 +45,6 @@ Suggests:
     spelling,
     testthat (>= 3.0.0),
     xgboost
-Config/roxygen2/version: 8.1.1
 Config/Needs/website: tidyverse/tidytemplate, rmarkdown
 Config/roxygen2/version: 8.1.2
 Config/testthat/edition: 3
@@ -57,6 +57,7 @@ Collate:
     'methods.R'
     'catboost.R'
     'constructor.R'
+    'dials.R'
     'lightgbm.R'
     'misc.R'
     'parsnip.R'
@@ -65,3 +66,4 @@ Collate:
     'rule_ensemble.R'
     'rules.R'
     'xgboost.R'
+    'zzz.R'
