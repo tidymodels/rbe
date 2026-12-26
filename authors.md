@@ -12,7 +12,7 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/tidymodels/rbe/blob/main/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/tidymodels/rbe/blob/v0.1.0/DESCRIPTION)
 
 Kuhn M (2026). *rbe: Rule-Based Ensembles*. R package version 0.1.0,
 <https://github.com/tidymodels/rbe>.
