@@ -251,10 +251,8 @@ rule_ensemble_lgb_bridge <- function(
     !!!args$boost
   )
 
-  trees_actual <- lorax::num_ensemble_members(tree_fit)
-  rules <- lorax::extract_rules(
+  rules <- extract_lgb_rules(
     tree_fit,
-    tree = 1:trees_actual,
     data = dplyr::bind_cols(predictors, processed$outcomes)
   )
   # In some cases (catboost) when there is no split, the return value might not
@@ -312,6 +310,20 @@ rule_ensemble_lgb_bridge <- function(
     ),
     class = c("rule_ensemble_lgb", "rule_ensemble")
   )
+}
+
+# When no tree has a split, lightgbm's table of trees has no rows and
+# lorax::extract_rules() fails, so an empty rule set is returned instead
+extract_lgb_rules <- function(tree_fit, data) {
+  tree_table <- lightgbm::lgb.model.dt.tree(tree_fit)
+  if (nrow(tree_table) == 0) {
+    res <- dplyr::tibble(tree = integer(0), rules = list(), id = integer(0))
+    class(res) <- c("rule_set_lgb.Booster", "rule_set", class(res))
+    return(res)
+  }
+
+  trees_actual <- lorax::num_ensemble_members(tree_fit)
+  lorax::extract_rules(tree_fit, tree = 1:trees_actual, data = data)
 }
 
 #' @export

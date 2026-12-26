@@ -2,7 +2,11 @@
 # Functions swiped from the recipes package
 
 names0 <- function(num, prefix = "rule_", call = rlang::caller_env()) {
-  rlang::check_number_whole(num, min = 1, call = call)
+  # Unlike recipes, zero is allowed since a model might not have any rules
+  rlang::check_number_whole(num, min = 0, call = call)
+  if (num == 0) {
+    return(character(0))
+  }
   ind <- format(seq_len(num))
   ind <- gsub(" ", "0", ind)
   paste0(prefix, ind)
