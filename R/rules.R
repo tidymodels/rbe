@@ -14,6 +14,16 @@ make_rule_matrix <- function(dat, rules, ptype) {
   pred_mat
 }
 
+prune_no_rules <- function(x) {
+  # When there is no catboost split, it returns a logical of `TRUE` instead of
+  # a call; we weed those out before making features or pruning
+  no_rule <- purrr::map_lgl(
+    x$rules,
+    ~ identical(.x, TRUE) | !inherits(.x, "call")
+  )
+  x[!no_rule, ]
+}
+
 # `rows` are the rows used to find columns to remove; all rows are returned
 prune_rules <- function(x, rows = seq_len(nrow(x))) {
   x_rows <- x[rows, , drop = FALSE]

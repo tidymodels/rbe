@@ -265,6 +265,9 @@ rule_ensemble_xgb_bridge <- function(
     tree = 1:trees_actual,
     data = predictors
   )
+  # In some cases (catboost) when there is no split, the return value might not
+  # by a call (e.g. a logical of `TRUE` instead of a call) we weed those out
+  rules <- prune_no_rules(rules)
   rules$label <- names0(nrow(rules))
 
   ptype <- predictor_ptype(predictors)

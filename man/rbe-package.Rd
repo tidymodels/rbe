@@ -14,6 +14,7 @@ Fit RuleFit models for regression and classification, as described by Friedman a
 Useful links:
 \itemize{
   \item \url{https://github.com/tidymodels/rbe}
+  \item \url{https://rbe.tidymodels.org/}
   \item Report bugs at \url{https://github.com/tidymodels/rbe/issues}
 }
 
@@ -28,7 +29,7 @@ Authors:
 
 Other contributors:
 \itemize{
-  \item Posit Software, PBC (\href{https://ror.org/03wc8by49}{ROR}) [copyright holder, funder]
+  \item Posit Software, PBC (ROR: 03wc8by49, \verb{https://ror.org/03wc8by49}) [copyright holder, funder]
 }
 
 }
