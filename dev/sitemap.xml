@@ -1,0 +1,21 @@
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://rbe.tidymodels.org/dev/LICENSE-text.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/LICENSE.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/authors.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/index.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/news/index.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/autoplot.rule_ensemble.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/index.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/model_matrix_sep.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/multi_predict.rule_ensemble.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/multi_predict_rule_ensemble_parsnip.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rbe-package.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/reexports.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rule_ensemble-object.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rule_ensemble.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rule_ensemble_ctb.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rule_ensemble_lgb.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/rule_ensemble_xgb.html</loc></url>
+<url><loc>https://rbe.tidymodels.org/dev/reference/show_rule.html</loc></url>
+</urlset>
+
