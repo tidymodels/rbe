@@ -253,6 +253,9 @@ rule_ensemble_ctb_bridge <- function(
     tree = 1:trees_actual,
     data = dplyr::bind_cols(predictors, processed$outcomes)
   )
+  # In some cases (catboost) when there is no split, the return value might not
+  # by a call (e.g. a logical of `TRUE` instead of a call) we weed those out
+  rules <- prune_no_rules(rules)
   rules$label <- names0(nrow(rules))
 
   ptype <- predictor_ptype(predictors)
