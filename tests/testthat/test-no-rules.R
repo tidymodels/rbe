@@ -1,11 +1,17 @@
 # Models where some or all of the trees have no splits (#18)
 
-# Fit a model where no tree can be split. A node needs as many samples as the
-# training set for xgboost and lightgbm; catboost has no such option for its
-# default trees, so their depth is zero.
+# Fit a model where no tree can be split since a node needs more samples than are
+# available. catboost only has this option for some types of trees.
 fit_no_splits <- function(engine, formula, data, ...) {
   if (engine == "ctb") {
-    res <- fit_engine(engine, formula, data = data, tree_depth = 0, ...)
+    res <- fit_engine(
+      engine,
+      formula,
+      data = data,
+      grow_policy = "Depthwise",
+      min_data_in_leaf = nrow(data) + 1,
+      ...
+    )
   } else {
     res <- fit_engine(engine, formula, data = data, min_n = nrow(data), ...)
   }

@@ -23,7 +23,7 @@ BugReports: https://github.com/tidymodels/rbe/issues
 Depends:
     R (>= 4.3.0)
 Imports: 
-    bonsai (>= 0.4.1),
+    bonsai (>= 0.5.0),
     cli,
     dplyr,
     generics,
